@@ -530,3 +530,9 @@ main {
         scroll-margin-top: 70px;
     }
 }
+
+/* Définition de la veille */
+.card-definition {
+    margin-bottom: 32px;
+    border-left: 4px solid var(--accent);
+}
